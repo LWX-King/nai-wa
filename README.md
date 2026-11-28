@@ -12,6 +12,8 @@
 >
 > **▶ [点这里直接玩](https://lwx-king.github.io/nai-wa/)**（GitHub Pages，需要联网）
 > 或者双击 `启动游戏.bat` 离线玩 —— 零安装、零依赖、不联网。
+>
+> **✨ 日系手绘重制版《雨停之前 · 奶蛙恋物语》**：**[点这里玩新版](https://lwx-king.github.io/nai-wa/remake/)** ｜ 离线双击 `启动新版游戏-雨停之前.bat`（或 `remake/启动游戏.bat`）
 
 ## 截图
 

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>雨停之前 · 奶蛙恋物语</title>
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="screen">
+  <div id="stage"></div>
+  <div id="err-box"></div>
+</div>
+<script src="js/assets.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/minis.js"></script>
+<script src="js/story.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.GAME) GAME.boot();
+});
+</script>
+</body>
+</html>

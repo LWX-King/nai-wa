@@ -25,3 +25,12 @@ iter-*/
 
 # ---- 如果想自己保留一份变声试听音频，取消下面这行的注释 ----
 # audio/_audition/*.mp3
+
+# ---- 本地工作区 / 宣传片工程 / 中间素材，不要上传 ----
+.workbuddy/
+naiwa-promo/
+tools/build-single.py
+remake/art/_concept/
+remake/art/_raw/
+remake/tools/
+remake/_verify/
